@@ -1,0 +1,57 @@
+import type { Project } from '../types';
+
+export const projects: Project[] = [
+  {
+    id: '1',
+    title: 'E-Commerce Platform',
+    description: 'A full-featured e-commerce platform with cart, checkout, and admin dashboard built with Vue 3 and Node.js.',
+    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop',
+    tags: ['Vue 3', 'TypeScript', 'Node.js', 'MongoDB'],
+    github: 'https://github.com/yourusername/ecommerce',
+    link: 'https://demo-ecommerce.com',
+    featured: true,
+  },
+  {
+    id: '2',
+    title: 'Task Management App',
+    description: 'A collaborative task management application with real-time updates, drag-and-drop, and team features.',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop',
+    tags: ['React', 'Firebase', 'Tailwind CSS'],
+    github: 'https://github.com/yourusername/taskmanager',
+    link: 'https://demo-taskmanager.com',
+    featured: true,
+  },
+  {
+    id: '3',
+    title: 'Weather Dashboard',
+    description: 'A beautiful weather dashboard with 7-day forecasts, interactive maps, and weather alerts.',
+    image: 'https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800&h=600&fit=crop',
+    tags: ['Vue 3', 'OpenWeather API', 'Chart.js'],
+    github: 'https://github.com/yourusername/weather',
+    featured: true,
+  },
+  {
+    id: '4',
+    title: 'Blog CMS',
+    description: 'A headless CMS for blogs with markdown support, SEO optimization, and analytics.',
+    image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&h=600&fit=crop',
+    tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma'],
+    github: 'https://github.com/yourusername/blog-cms',
+  },
+  {
+    id: '5',
+    title: 'Fitness Tracker',
+    description: 'Track workouts, calories, and progress with data visualization and goal setting.',
+    image: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=600&fit=crop',
+    tags: ['React Native', 'TypeScript', 'SQLite'],
+    github: 'https://github.com/yourusername/fitness',
+  },
+  {
+    id: '6',
+    title: 'Portfolio Generator',
+    description: 'Generate beautiful portfolio websites from templates with live preview and export.',
+    image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&h=600&fit=crop',
+    tags: ['Vue 3', 'Vite', 'TailwindCSS'],
+    github: 'https://github.com/yourusername/portfolio-gen',
+  },
+];
