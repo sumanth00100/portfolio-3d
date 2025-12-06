@@ -4,7 +4,9 @@ A modern, interactive portfolio website built with Vue 3, TypeScript, Vite, and 
 
 ## ✨ Features
 
-- **3D Hero Scene**: Interactive Three.js-powered 3D background with particles and parallax effects
+- **3D Hero Scene**: Two options available:
+  - **CodeToUIHero** (default): Animated code symbols that assemble into a wireframe UI - perfect for showcasing frontend development
+  - **ThreeHero**: Animated orb with particles and parallax effects
 - **Modern UI**: Clean, professional design with smooth animations
 - **Responsive**: Mobile-first design that works on all devices
 - **Accessible**: WCAG compliant with proper ARIA labels and keyboard navigation
@@ -39,6 +41,24 @@ npm run preview
 ```
 
 ## 📝 Customization
+
+### Switch Hero Components
+
+You can switch between the two 3D hero animations:
+
+**CodeToUIHero** (Current - Code-to-UI transformation):
+```vue
+// In src/views/Home.vue
+import CodeToUIHero from '../components/CodeToUIHero.vue';
+<CodeToUIHero />
+```
+
+**ThreeHero** (Orb with particles):
+```vue
+// In src/views/Home.vue
+import ThreeHero from '../components/ThreeHero.vue';
+<ThreeHero />
+```
 
 ### Update Personal Information
 

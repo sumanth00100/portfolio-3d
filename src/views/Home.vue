@@ -2,7 +2,7 @@
   <div class="home">
     <!-- Hero Section with 3D Background -->
     <section class="hero-section">
-      <ThreeHero />
+      <CodeToUIHero />
       <div class="hero-content">
         <h1 class="hero-title">
           Hi, I'm <span class="highlight">Your Name</span>
@@ -69,7 +69,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import ThreeHero from '../components/ThreeHero.vue';
+import CodeToUIHero from '../components/CodeToUIHero.vue';
 import SkillBadge from '../components/SkillBadge.vue';
 import ProjectCard from '../components/ProjectCard.vue';
 import { skills } from '../data/skills';
