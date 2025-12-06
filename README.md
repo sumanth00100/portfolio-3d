@@ -1,6 +1,14 @@
-# 3D Portfolio Website
+# Sumanth Reddy - Portfolio Website
 
-A modern, interactive portfolio website built with Vue 3, TypeScript, Vite, and Three.js featuring a 3D hero scene with animated particles and an orb.
+A modern, interactive portfolio website showcasing my work as a Frontend-Focused Full-Stack Software Engineer. Built with Vue 3, TypeScript, Vite, and Three.js featuring an animated "Code-to-UI" hero scene.
+
+## 👨‍💻 About
+
+**Sumanth Reddy**  
+Frontend-Focused Full-Stack Software Engineer  
+*Vue/React engineer focused on performance, UX, and reliable integrations*
+
+Frontend-focused engineer at CrossCountry Mortgage building mortgage and internal business portals. Strong in Vue 3 + TypeScript, reusable component design, and integrating APIs/microservices. Experienced in debugging production issues, collaborating with QA/API teams, and improving test automation.
 
 ## ✨ Features
 
@@ -62,11 +70,20 @@ import ThreeHero from '../components/ThreeHero.vue';
 
 ### Update Personal Information
 
-1. **Home Page** (`src/views/Home.vue`): Update name and introduction
-2. **Contact Info** (`src/views/Contact.vue`): Update email, GitHub, LinkedIn, location
-3. **Timeline** (`src/data/timeline.ts`): Update work experience and education
-4. **Skills** (`src/data/skills.ts`): Update your skills and expertise levels
-5. **Projects** (`src/data/projects.ts`): Update with your own projects
+1. **Home Page** (`src/views/Home.vue`): Name and tagline are already set
+2. **Contact Info** (`src/views/Contact.vue`): Email, GitHub, LinkedIn are configured
+3. **Timeline** (`src/data/timeline.ts`): Work experience is updated
+4. **Skills** (`src/data/skills.ts`): Skills are customized for your tech stack
+5. **Projects** (`src/data/projects.ts`): Featured projects are added
+
+### Add Your Own Projects
+
+Edit `src/data/projects.ts` and add your personal/side projects with:
+- Project title, description
+- Technologies used (tags)
+- GitHub repo link
+- Live demo link (if available)
+- Set `featured: true` for top 3 projects
 
 ### Replace Resume
 

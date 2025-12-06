@@ -5,13 +5,13 @@
       <CodeToUIHero />
       <div class="hero-content">
         <h1 class="hero-title">
-          Hi, I'm <span class="highlight">Your Name</span>
+          Hi, I'm <span class="highlight">Sumanth Reddy</span>
         </h1>
         <p class="hero-subtitle">
-          Full Stack Developer & Creative Problem Solver
+          Frontend-Focused Full-Stack Software Engineer
         </p>
         <p class="hero-description">
-          I build modern, performant web applications with a focus on user experience and clean code.
+          Vue/React engineer focused on performance, UX, and reliable integrations. I build clean, scalable UIs and ship production features fast.
         </p>
         <div class="hero-cta">
           <router-link to="/projects">
@@ -82,8 +82,8 @@ const featuredProjects = computed(() =>
 const skillsByCategory = computed(() => {
   const categories = {
     frontend: 'Frontend',
-    backend: 'Backend',
-    tools: 'Tools & Others'
+    backend: 'Backend & APIs',
+    tools: 'Testing & DevOps'
   };
 
   return Object.entries(categories).map(([key, name]) => ({

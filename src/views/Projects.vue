@@ -4,7 +4,7 @@
       <header class="projects-header">
         <h1 class="page-title">My Projects</h1>
         <p class="page-description">
-          A collection of my work showcasing web development, design, and problem-solving skills.
+          A showcase of enterprise applications, automation frameworks, and full-stack projects I've built with Vue, React, Node.js, and modern tooling.
         </p>
       </header>
 

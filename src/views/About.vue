@@ -13,8 +13,9 @@
         </div>
         <h1 class="page-title">About Me</h1>
         <p class="intro-text">
-          Passionate full-stack developer with a love for creating elegant solutions to complex problems.
-          I specialize in building modern web applications that prioritize user experience and performance.
+          I'm a software engineer with a strong frontend focus, building enterprise web apps in Vue 3/TypeScript and React. 
+          I care about clean UI architecture, reusable components, accessibility-friendly design, and performance. 
+          I also enjoy going beyond UI—debugging API issues, improving automation, and helping teams ship reliably.
         </p>
       </header>
 
@@ -23,18 +24,19 @@
         <h2 class="section-title">My Story</h2>
         <div class="story-content">
           <p>
-            I started my journey in web development over {{ new Date().getFullYear() - 2018 }} years ago, 
-            driven by curiosity and a passion for technology. What began as experimenting with HTML and CSS 
-            has evolved into a full-fledged career building enterprise applications and leading development teams.
+            I'm a frontend-focused engineer building mortgage and internal business portals at CrossCountry Mortgage. 
+            I work primarily with Vue 3 + TypeScript, focusing on reusable component design, clean UI architecture, 
+            and integrating APIs/microservices to deliver production-ready features.
           </p>
           <p>
-            Today, I focus on creating exceptional digital experiences using modern frameworks and best practices. 
-            I'm particularly interested in performance optimization, accessibility, and building scalable applications 
-            that solve real-world problems.
+            My day-to-day involves building complex form workflows, handling data validation, integrating with multiple 
+            backend services, and debugging production issues end-to-end. I collaborate closely with QA, product, and 
+            API teams to ensure our applications are reliable and performant.
           </p>
           <p>
-            When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, 
-            or sharing knowledge through technical writing and mentoring.
+            Beyond frontend development, I'm passionate about test automation and have improved our E2E testing framework 
+            using Playwright + TypeScript. I believe in writing maintainable code, building accessible interfaces, and 
+            continuously improving both the product and the development process.
           </p>
         </div>
       </section>
