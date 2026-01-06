@@ -77,6 +77,17 @@ You can switch between the two 3D hero animations:
 4. **Skills** (`src/data/skills.ts`): Skills are customized for your tech stack
 5. **Projects** (`src/data/projects.ts`): Featured projects are added
 
+### Setup Email for Contact Form (Recommended)
+
+The contact form currently uses a mailto link. For a better user experience with direct email sending:
+
+1. Follow the [EmailJS Setup Guide](./EMAILJS_SETUP.md)
+2. Get your EmailJS credentials (free - 200 emails/month)
+3. Update the credentials in `src/views/Contact.vue`
+4. Uncomment the EmailJS code block
+
+**Takes 5-10 minutes to setup!**
+
 ### Add Your Own Projects
 
 Edit `src/data/projects.ts` and add your personal/side projects with:

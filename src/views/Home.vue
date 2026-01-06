@@ -7,13 +7,12 @@
         <h1 class="hero-title">
           Hi, I'm <span class="highlight">Sumanth Reddy</span>
         </h1>
-        <p class="hero-subtitle">
-          Full-Stack Software Engineer
-        </p>
+        <p class="hero-subtitle">Frontend-Focused Full-Stack Engineer</p>
         <p class="hero-description">
-          4+ years building performance-critical web apps with React, Vue & TypeScript. 
-          Strong in cloud-native systems (AWS EKS), CI/CD, and test automation. 
-          I build clean, scalable UIs and ship production features that serve thousands of users.
+          4+ years building performance-critical web apps with React, Vue &
+          TypeScript. Specialized in creating exceptional user experiences with modern
+          frontend frameworks, backed by robust cloud-native systems (AWS EKS), CI/CD,
+          and test automation. I craft pixel-perfect, scalable UIs that serve thousands of users.
         </p>
         <div class="hero-cta">
           <router-link to="/projects">

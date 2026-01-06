@@ -224,7 +224,14 @@
 
 <script setup lang="ts">
 import { ref, reactive } from "vue";
+import emailjs from "@emailjs/browser";
 import type { ContactFormData } from "../types";
+
+// EmailJS Configuration
+// Get your keys from: https://www.emailjs.com/
+const EMAILJS_SERVICE_ID = "service_6t11s26";
+const EMAILJS_TEMPLATE_ID = "template_beoy7c4";
+const EMAILJS_PUBLIC_KEY = "sHee_n30pV8l_2TNw";
 
 const formData = reactive<ContactFormData>({
   name: "",
@@ -281,7 +288,7 @@ const validateForm = (): boolean => {
   return Object.keys(errors).length === 0;
 };
 
-const handleSubmit = () => {
+const handleSubmit = async () => {
   submitStatus.value = "idle";
 
   if (!validateForm()) {
@@ -290,15 +297,21 @@ const handleSubmit = () => {
 
   isSubmitting.value = true;
 
-  // Simulate form submission with mailto fallback
-  setTimeout(() => {
-    const mailtoLink = `mailto:sgurram1107@gmail.com?subject=${encodeURIComponent(
-      formData.subject
-    )}&body=${encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
-    )}`;
-
-    window.location.href = mailtoLink;
+  try {
+    // Method 1: Using EmailJS (Direct email sending - No email client popup)
+    // Replace the credentials above after setting up EmailJS
+    await emailjs.send(
+      EMAILJS_SERVICE_ID,
+      EMAILJS_TEMPLATE_ID,
+      {
+        from_name: formData.name,
+        from_email: formData.email,
+        subject: formData.subject,
+        message: formData.message,
+        to_email: "sgurram1107@gmail.com",
+      },
+      EMAILJS_PUBLIC_KEY
+    );
 
     // Reset form
     Object.keys(formData).forEach((key) => {
@@ -306,13 +319,22 @@ const handleSubmit = () => {
     });
 
     submitStatus.value = "success";
-    isSubmitting.value = false;
 
     // Clear success message after 5 seconds
     setTimeout(() => {
       submitStatus.value = "idle";
     }, 5000);
-  }, 500);
+  } catch (error) {
+    console.error("Failed to send message:", error);
+    submitStatus.value = "error";
+
+    // Clear error message after 5 seconds
+    setTimeout(() => {
+      submitStatus.value = "idle";
+    }, 5000);
+  } finally {
+    isSubmitting.value = false;
+  }
 };
 </script>
 

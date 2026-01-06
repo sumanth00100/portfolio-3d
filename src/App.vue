@@ -51,7 +51,7 @@ const closeMobileMenu = () => {
     </main>
 
     <footer class="footer">
-      <p>&copy; 2024 Sumanth Reddy. Built with Vue 3 + TypeScript + Three.js</p>
+      <p>&copy; 2024 Sumanth Reddy - Frontend-Focused Full-Stack Engineer | Built with Vue 3 + TypeScript + Three.js</p>
     </footer>
   </div>
 </template>

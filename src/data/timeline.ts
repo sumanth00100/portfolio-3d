@@ -3,10 +3,10 @@ import type { TimelineItem } from "../types";
 export const timeline: TimelineItem[] = [
   {
     year: "Jan 2024 – Present",
-    title: "Software Engineer",
+    title: "Frontend-Focused Full-Stack Engineer",
     company: "CrossCountry Mortgage, LLC., Charlotte, NC",
     description:
-      "Architected full-stack Vue, React, and TypeScript applications with .NET Core APIs serving 6,000+ loan officers. Built Storybook component libraries, integrated FreddieMac AI OCR reducing verification time by 70%, and automated E2E testing with Playwright achieving 70% workflow coverage.",
+      "Lead frontend architecture with Vue 3, React, and TypeScript, backed by .NET Core APIs serving 6,000+ loan officers. Built accessible Storybook component libraries reducing UI dev time by 30%, integrated FreddieMac AI OCR with seamless frontend workflows (70% faster verification), and automated E2E testing with Playwright achieving 70% UI workflow coverage.",
     type: "work",
   },
   {
@@ -19,10 +19,10 @@ export const timeline: TimelineItem[] = [
   },
   {
     year: "Oct 2020 – Dec 2021",
-    title: "Associate Software Engineer",
+    title: "Frontend Developer (React + Java/Spring Boot)",
     company: "Infor Pvt Ltd., Hyderabad, India",
     description:
-      "Developed full-stack React, Java, Spring Boot applications supporting 60,000+ FSM users. Built mobile widgets and REST/SOAP APIs for financial modules, and integrated FSM data via 50,000+ monthly BOD/XML transactions, reducing data-sync errors by 40%.",
+      "Built enterprise React applications for 60,000+ FSM users backed by Java/Spring Boot APIs. Developed mobile-responsive widgets, REST/SOAP integrations for financial modules, and handled 50,000+ monthly BOD/XML transactions, reducing data-sync errors by 40%.",
     type: "work",
   },
   {

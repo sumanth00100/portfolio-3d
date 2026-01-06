@@ -21,10 +21,12 @@
         </div>
         <h1 class="page-title">About Me</h1>
         <p class="intro-text">
-          Full-stack Software Engineer with 4+ years of experience building and scaling performance-critical 
-          web applications using React, Vue and TypeScript, backed by .NET Core and Node.js microservices. 
-          Proven at improving reliability, reducing latency, and automating workflows for platforms serving 
-          thousands of users. Strong in cloud-native systems (AWS EKS, Docker), CI/CD pipelines, and test automation.
+          Frontend-Focused Full-Stack Engineer with 4+ years of experience crafting
+          exceptional user experiences with React, Vue, and TypeScript. Specialized in
+          building performance-critical, accessible web applications backed by modern
+          cloud-native architectures (.NET Core, Node.js, AWS EKS). Proven track record
+          of improving UI performance, reducing development time, and creating scalable
+          component systems that serve thousands of users daily.
         </p>
       </header>
 
@@ -33,21 +35,27 @@
         <h2 class="section-title">My Story</h2>
         <div class="story-content">
           <p>
-            I'm a Full-Stack Software Engineer with 4+ years of experience building and scaling performance-critical 
-            web applications. Currently at CrossCountry Mortgage, I architect and lead full-stack development using 
-            Vue 3, React, and TypeScript, backed by .NET Core APIs and MongoDB, serving 6,000+ loan officers.
+            I'm a Frontend-Focused Full-Stack Engineer with 4+ years of experience
+            crafting modern, high-performance web applications. Currently at CrossCountry
+            Mortgage, I lead frontend architecture and development using Vue 3, React, and
+            TypeScript, creating intuitive user interfaces backed by .NET Core APIs and
+            MongoDB—serving 6,000+ loan officers daily.
           </p>
           <p>
-            My expertise spans the entire development lifecycle—from designing accessible Storybook component libraries 
-            and reducing UI development time by 30%, to integrating FreddieMac AI-powered OCR that cut W-2 verification 
-            time by 70% (from ~30 min to under 10 min). I've automated E2E testing with Playwright, covering 70% of 
-            core workflows and improving production reliability by 35% through proactive Dynatrace monitoring.
+            My passion lies in creating exceptional user experiences. I've designed and built
+            accessible Storybook component libraries that reduced UI development time by 30%,
+            integrated FreddieMac AI-powered OCR with seamless frontend workflows that cut W-2
+            verification time by 70% (from ~30 min to under 10 min), and architected responsive,
+            pixel-perfect interfaces that delight users. I've automated E2E testing with Playwright,
+            covering 70% of core UI workflows, and improved production reliability by 35% through
+            proactive Dynatrace monitoring.
           </p>
           <p>
-            Before CrossCountry, I built enterprise solutions at Infor supporting 60,000+ FSM users with React, Java, 
-            and Spring Boot, and led frontend development at Ridhan Technologies where I contributed to a healthcare 
-            platform that achieved 40% user engagement growth. I'm passionate about clean architecture, accessibility, 
-            performance optimization, and building systems that scale.
+            Before CrossCountry, I built enterprise React applications at Infor supporting 60,000+
+            FSM users with Java and Spring Boot backends, and led frontend development at Ridhan
+            Technologies where I crafted a healthcare platform's UI that achieved 40% user engagement
+            growth. I'm passionate about modern frontend frameworks, design systems, accessibility,
+            performance optimization, and building beautiful interfaces backed by scalable architecture.
           </p>
         </div>
       </section>
