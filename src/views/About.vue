@@ -5,7 +5,15 @@
       <header class="about-header">
         <div class="profile-image">
           <div class="image-placeholder">
-            <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100"
+              height="100"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
               <circle cx="12" cy="7" r="4"></circle>
             </svg>
@@ -13,9 +21,10 @@
         </div>
         <h1 class="page-title">About Me</h1>
         <p class="intro-text">
-          I'm a software engineer with a strong frontend focus, building enterprise web apps in Vue 3/TypeScript and React. 
-          I care about clean UI architecture, reusable components, accessibility-friendly design, and performance. 
-          I also enjoy going beyond UI—debugging API issues, improving automation, and helping teams ship reliably.
+          Full-stack Software Engineer with 4+ years of experience building and scaling performance-critical 
+          web applications using React, Vue and TypeScript, backed by .NET Core and Node.js microservices. 
+          Proven at improving reliability, reducing latency, and automating workflows for platforms serving 
+          thousands of users. Strong in cloud-native systems (AWS EKS, Docker), CI/CD pipelines, and test automation.
         </p>
       </header>
 
@@ -24,19 +33,21 @@
         <h2 class="section-title">My Story</h2>
         <div class="story-content">
           <p>
-            I'm a frontend-focused engineer building mortgage and internal business portals at CrossCountry Mortgage. 
-            I work primarily with Vue 3 + TypeScript, focusing on reusable component design, clean UI architecture, 
-            and integrating APIs/microservices to deliver production-ready features.
+            I'm a Full-Stack Software Engineer with 4+ years of experience building and scaling performance-critical 
+            web applications. Currently at CrossCountry Mortgage, I architect and lead full-stack development using 
+            Vue 3, React, and TypeScript, backed by .NET Core APIs and MongoDB, serving 6,000+ loan officers.
           </p>
           <p>
-            My day-to-day involves building complex form workflows, handling data validation, integrating with multiple 
-            backend services, and debugging production issues end-to-end. I collaborate closely with QA, product, and 
-            API teams to ensure our applications are reliable and performant.
+            My expertise spans the entire development lifecycle—from designing accessible Storybook component libraries 
+            and reducing UI development time by 30%, to integrating FreddieMac AI-powered OCR that cut W-2 verification 
+            time by 70% (from ~30 min to under 10 min). I've automated E2E testing with Playwright, covering 70% of 
+            core workflows and improving production reliability by 35% through proactive Dynatrace monitoring.
           </p>
           <p>
-            Beyond frontend development, I'm passionate about test automation and have improved our E2E testing framework 
-            using Playwright + TypeScript. I believe in writing maintainable code, building accessible interfaces, and 
-            continuously improving both the product and the development process.
+            Before CrossCountry, I built enterprise solutions at Infor supporting 60,000+ FSM users with React, Java, 
+            and Spring Boot, and led frontend development at Ridhan Technologies where I contributed to a healthcare 
+            platform that achieved 40% user engagement growth. I'm passionate about clean architecture, accessibility, 
+            performance optimization, and building systems that scale.
           </p>
         </div>
       </section>
@@ -45,23 +56,50 @@
       <section class="timeline-section">
         <h2 class="section-title">Professional Journey</h2>
         <div class="timeline">
-          <div 
-            v-for="(item, index) in timeline" 
+          <div
+            v-for="(item, index) in timeline"
             :key="index"
             class="timeline-item"
             :class="`timeline-${item.type}`"
           >
             <div class="timeline-marker">
               <span class="timeline-icon">
-                <svg v-if="item.type === 'work'" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <svg
+                  v-if="item.type === 'work'"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
                   <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
                   <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
                 </svg>
-                <svg v-else-if="item.type === 'education'" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <svg
+                  v-else-if="item.type === 'education'"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
                   <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
                   <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
                 </svg>
-                <svg v-else xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <svg
+                  v-else
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                   <polyline points="22 4 12 14.01 9 11.01"></polyline>
                 </svg>
@@ -70,7 +108,9 @@
             <div class="timeline-content">
               <span class="timeline-year">{{ item.year }}</span>
               <h3 class="timeline-title">{{ item.title }}</h3>
-              <p v-if="item.company" class="timeline-company">{{ item.company }}</p>
+              <p v-if="item.company" class="timeline-company">
+                {{ item.company }}
+              </p>
               <p class="timeline-description">{{ item.description }}</p>
             </div>
           </div>
@@ -82,13 +122,21 @@
         <h2>Let's Work Together</h2>
         <p>Interested in collaborating or have a project in mind?</p>
         <div class="cta-buttons">
-          <a 
-            href="/resume.pdf" 
-            download 
+          <a
+            href="/resume.pdf"
+            download
             class="resume-btn"
             aria-label="Download resume"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
               <polyline points="7 10 12 15 17 10"></polyline>
               <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -105,7 +153,7 @@
 </template>
 
 <script setup lang="ts">
-import { timeline } from '../data/timeline';
+import { timeline } from "../data/timeline";
 </script>
 
 <style scoped>
@@ -200,7 +248,7 @@ import { timeline } from '../data/timeline';
 }
 
 .section-title::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -8px;
   left: 0;
@@ -239,7 +287,7 @@ import { timeline } from '../data/timeline';
 }
 
 .timeline::before {
-  content: '';
+  content: "";
   position: absolute;
   left: 30px;
   top: 0;
@@ -255,11 +303,21 @@ import { timeline } from '../data/timeline';
   animation: slideInLeft 0.5s ease-out both;
 }
 
-.timeline-item:nth-child(1) { animation-delay: 0.6s; }
-.timeline-item:nth-child(2) { animation-delay: 0.7s; }
-.timeline-item:nth-child(3) { animation-delay: 0.8s; }
-.timeline-item:nth-child(4) { animation-delay: 0.9s; }
-.timeline-item:nth-child(5) { animation-delay: 1s; }
+.timeline-item:nth-child(1) {
+  animation-delay: 0.6s;
+}
+.timeline-item:nth-child(2) {
+  animation-delay: 0.7s;
+}
+.timeline-item:nth-child(3) {
+  animation-delay: 0.8s;
+}
+.timeline-item:nth-child(4) {
+  animation-delay: 0.9s;
+}
+.timeline-item:nth-child(5) {
+  animation-delay: 1s;
+}
 
 @keyframes slideInLeft {
   from {

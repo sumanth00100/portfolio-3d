@@ -4,14 +4,16 @@
       <header class="projects-header">
         <h1 class="page-title">My Projects</h1>
         <p class="page-description">
-          A showcase of enterprise applications, automation frameworks, and full-stack projects I've built with Vue, React, Node.js, and modern tooling.
+          A showcase of enterprise applications, automation frameworks, and
+          full-stack projects I've built with Vue, React, Node.js, and modern
+          tooling.
         </p>
       </header>
 
       <!-- Filter Section -->
       <div class="filters">
-        <button 
-          v-for="tag in allTags" 
+        <button
+          v-for="tag in allTags"
           :key="tag"
           @click="toggleFilter(tag)"
           :class="{ active: selectedTags.includes(tag) }"
@@ -20,8 +22,8 @@
         >
           {{ tag }}
         </button>
-        <button 
-          v-if="selectedTags.length > 0" 
+        <button
+          v-if="selectedTags.length > 0"
           @click="clearFilters"
           class="clear-btn"
         >
@@ -32,10 +34,10 @@
       <!-- Projects Grid -->
       <div class="projects-grid">
         <TransitionGroup name="project-list">
-          <ProjectCard 
-            v-for="project in filteredProjects" 
-            :key="project.id" 
-            :project="project" 
+          <ProjectCard
+            v-for="project in filteredProjects"
+            :key="project.id"
+            :project="project"
           />
         </TransitionGroup>
       </div>
@@ -50,17 +52,17 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed } from 'vue';
-import ProjectCard from '../components/ProjectCard.vue';
-import { projects } from '../data/projects';
+import { ref, computed } from "vue";
+import ProjectCard from "../components/ProjectCard.vue";
+import { projects } from "../data/projects";
 
 const selectedTags = ref<string[]>([]);
 
 // Get all unique tags from projects
 const allTags = computed(() => {
   const tags = new Set<string>();
-  projects.forEach(project => {
-    project.tags.forEach(tag => tags.add(tag));
+  projects.forEach((project) => {
+    project.tags.forEach((tag) => tags.add(tag));
   });
   return Array.from(tags).sort();
 });
@@ -70,8 +72,8 @@ const filteredProjects = computed(() => {
   if (selectedTags.value.length === 0) {
     return projects;
   }
-  return projects.filter(project =>
-    selectedTags.value.some(tag => project.tags.includes(tag))
+  return projects.filter((project) =>
+    selectedTags.value.some((tag) => project.tags.includes(tag))
   );
 });
 

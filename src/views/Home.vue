@@ -8,10 +8,12 @@
           Hi, I'm <span class="highlight">Sumanth Reddy</span>
         </h1>
         <p class="hero-subtitle">
-          Frontend-Focused Full-Stack Software Engineer
+          Full-Stack Software Engineer
         </p>
         <p class="hero-description">
-          Vue/React engineer focused on performance, UX, and reliable integrations. I build clean, scalable UIs and ship production features fast.
+          4+ years building performance-critical web apps with React, Vue & TypeScript. 
+          Strong in cloud-native systems (AWS EKS), CI/CD, and test automation. 
+          I build clean, scalable UIs and ship production features that serve thousands of users.
         </p>
         <div class="hero-cta">
           <router-link to="/projects">
@@ -32,13 +34,17 @@
       <div class="container">
         <h2 class="section-title">Skills & Technologies</h2>
         <div class="skills-grid">
-          <div v-for="category in skillsByCategory" :key="category.name" class="skill-category">
+          <div
+            v-for="category in skillsByCategory"
+            :key="category.name"
+            class="skill-category"
+          >
             <h3 class="category-title">{{ category.name }}</h3>
             <div class="skills-list">
-              <SkillBadge 
-                v-for="skill in category.skills" 
-                :key="skill.name" 
-                :skill="skill" 
+              <SkillBadge
+                v-for="skill in category.skills"
+                :key="skill.name"
+                :skill="skill"
               />
             </div>
           </div>
@@ -51,10 +57,10 @@
       <div class="container">
         <h2 class="section-title">Featured Projects</h2>
         <div class="projects-grid">
-          <ProjectCard 
-            v-for="project in featuredProjects" 
-            :key="project.id" 
-            :project="project" 
+          <ProjectCard
+            v-for="project in featuredProjects"
+            :key="project.id"
+            :project="project"
           />
         </div>
         <div class="view-all-container">
@@ -68,27 +74,27 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue';
-import CodeToUIHero from '../components/CodeToUIHero.vue';
-import SkillBadge from '../components/SkillBadge.vue';
-import ProjectCard from '../components/ProjectCard.vue';
-import { skills } from '../data/skills';
-import { projects } from '../data/projects';
+import { computed } from "vue";
+import CodeToUIHero from "../components/CodeToUIHero.vue";
+import SkillBadge from "../components/SkillBadge.vue";
+import ProjectCard from "../components/ProjectCard.vue";
+import { skills } from "../data/skills";
+import { projects } from "../data/projects";
 
-const featuredProjects = computed(() => 
-  projects.filter(p => p.featured).slice(0, 3)
+const featuredProjects = computed(() =>
+  projects.filter((p) => p.featured).slice(0, 3)
 );
 
 const skillsByCategory = computed(() => {
   const categories = {
-    frontend: 'Frontend',
-    backend: 'Backend & APIs',
-    tools: 'Testing & DevOps'
+    frontend: "Frontend",
+    backend: "Backend & APIs",
+    tools: "Cloud & DevOps",
   };
 
   return Object.entries(categories).map(([key, name]) => ({
     name,
-    skills: skills.filter(s => s.category === key)
+    skills: skills.filter((s) => s.category === key),
   }));
 });
 </script>
@@ -200,7 +206,11 @@ const skillsByCategory = computed(() => {
 }
 
 @keyframes bounce {
-  0%, 20%, 50%, 80%, 100% {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
     transform: translateX(-50%) translateY(0);
   }
   40% {
@@ -246,7 +256,7 @@ const skillsByCategory = computed(() => {
 }
 
 .section-title::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -10px;
   left: 0;

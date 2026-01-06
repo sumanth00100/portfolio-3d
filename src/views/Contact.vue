@@ -4,7 +4,8 @@
       <header class="contact-header">
         <h1 class="page-title">Get In Touch</h1>
         <p class="page-description">
-          Interested in collaborating or have a project in mind? Let's connect and build something great together!
+          Interested in collaborating or have a project in mind? Let's connect
+          and build something great together!
         </p>
       </header>
 
@@ -15,8 +16,18 @@
           <div class="info-items">
             <a href="mailto:sgurram1107@gmail.com" class="info-item">
               <div class="info-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  ></path>
                   <polyline points="22,6 12,13 2,6"></polyline>
                 </svg>
               </div>
@@ -26,10 +37,25 @@
               </div>
             </a>
 
-            <a href="https://github.com/sumanth00100" target="_blank" rel="noopener noreferrer" class="info-item">
+            <a
+              href="https://github.com/sumanth00100"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="info-item"
+            >
               <div class="info-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  ></path>
                 </svg>
               </div>
               <div class="info-content">
@@ -38,10 +64,25 @@
               </div>
             </a>
 
-            <a href="https://www.linkedin.com/in/gurramsumanthreddy/" target="_blank" rel="noopener noreferrer" class="info-item">
+            <a
+              href="https://www.linkedin.com/in/gurramsumanthreddy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="info-item"
+            >
               <div class="info-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  ></path>
                   <rect x="2" y="9" width="4" height="12"></rect>
                   <circle cx="4" cy="4" r="2"></circle>
                 </svg>
@@ -54,8 +95,18 @@
 
             <div class="info-item">
               <div class="info-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
                   <circle cx="12" cy="10" r="3"></circle>
                 </svg>
               </div>
@@ -70,7 +121,7 @@
         <!-- Contact Form -->
         <form @submit.prevent="handleSubmit" class="contact-form" novalidate>
           <h2>Send a Message</h2>
-          
+
           <div class="form-group">
             <label for="name">Name <span class="required">*</span></label>
             <input
@@ -83,7 +134,9 @@
               @blur="validateField('name')"
               @input="clearError('name')"
             />
-            <span v-if="errors.name" class="error-message" role="alert">{{ errors.name }}</span>
+            <span v-if="errors.name" class="error-message" role="alert">{{
+              errors.name
+            }}</span>
           </div>
 
           <div class="form-group">
@@ -98,7 +151,9 @@
               @blur="validateField('email')"
               @input="clearError('email')"
             />
-            <span v-if="errors.email" class="error-message" role="alert">{{ errors.email }}</span>
+            <span v-if="errors.email" class="error-message" role="alert">{{
+              errors.email
+            }}</span>
           </div>
 
           <div class="form-group">
@@ -113,7 +168,9 @@
               @blur="validateField('subject')"
               @input="clearError('subject')"
             />
-            <span v-if="errors.subject" class="error-message" role="alert">{{ errors.subject }}</span>
+            <span v-if="errors.subject" class="error-message" role="alert">{{
+              errors.subject
+            }}</span>
           </div>
 
           <div class="form-group">
@@ -128,11 +185,13 @@
               @blur="validateField('message')"
               @input="clearError('message')"
             ></textarea>
-            <span v-if="errors.message" class="error-message" role="alert">{{ errors.message }}</span>
+            <span v-if="errors.message" class="error-message" role="alert">{{
+              errors.message
+            }}</span>
           </div>
 
-          <button 
-            type="submit" 
+          <button
+            type="submit"
             class="submit-btn"
             :disabled="isSubmitting"
             :aria-busy="isSubmitting"
@@ -141,12 +200,21 @@
             <span v-else>Sending...</span>
           </button>
 
-          <div v-if="submitStatus === 'success'" class="success-message" role="status">
+          <div
+            v-if="submitStatus === 'success'"
+            class="success-message"
+            role="status"
+          >
             Message sent successfully! I'll get back to you soon.
           </div>
 
-          <div v-if="submitStatus === 'error'" class="error-banner" role="alert">
-            Failed to send message. Please try emailing directly at your.email@example.com
+          <div
+            v-if="submitStatus === 'error'"
+            class="error-banner"
+            role="alert"
+          >
+            Failed to send message. Please try emailing directly at
+            sgurram1107@gmail.com
           </div>
         </form>
       </div>
@@ -155,48 +223,48 @@
 </template>
 
 <script setup lang="ts">
-import { ref, reactive } from 'vue';
-import type { ContactFormData } from '../types';
+import { ref, reactive } from "vue";
+import type { ContactFormData } from "../types";
 
 const formData = reactive<ContactFormData>({
-  name: '',
-  email: '',
-  subject: '',
-  message: '',
+  name: "",
+  email: "",
+  subject: "",
+  message: "",
 });
 
 const errors = reactive<Record<string, string>>({});
 const isSubmitting = ref(false);
-const submitStatus = ref<'idle' | 'success' | 'error'>('idle');
+const submitStatus = ref<"idle" | "success" | "error">("idle");
 
 const validateField = (field: keyof ContactFormData) => {
   switch (field) {
-    case 'name':
+    case "name":
       if (!formData.name.trim()) {
-        errors.name = 'Name is required';
+        errors.name = "Name is required";
       } else if (formData.name.trim().length < 2) {
-        errors.name = 'Name must be at least 2 characters';
+        errors.name = "Name must be at least 2 characters";
       }
       break;
-    case 'email':
+    case "email":
       if (!formData.email.trim()) {
-        errors.email = 'Email is required';
+        errors.email = "Email is required";
       } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
-        errors.email = 'Please enter a valid email address';
+        errors.email = "Please enter a valid email address";
       }
       break;
-    case 'subject':
+    case "subject":
       if (!formData.subject.trim()) {
-        errors.subject = 'Subject is required';
+        errors.subject = "Subject is required";
       } else if (formData.subject.trim().length < 3) {
-        errors.subject = 'Subject must be at least 3 characters';
+        errors.subject = "Subject must be at least 3 characters";
       }
       break;
-    case 'message':
+    case "message":
       if (!formData.message.trim()) {
-        errors.message = 'Message is required';
+        errors.message = "Message is required";
       } else if (formData.message.trim().length < 10) {
-        errors.message = 'Message must be at least 10 characters';
+        errors.message = "Message must be at least 10 characters";
       }
       break;
   }
@@ -207,15 +275,15 @@ const clearError = (field: keyof ContactFormData) => {
 };
 
 const validateForm = (): boolean => {
-  Object.keys(formData).forEach(key => {
+  Object.keys(formData).forEach((key) => {
     validateField(key as keyof ContactFormData);
   });
   return Object.keys(errors).length === 0;
 };
 
 const handleSubmit = () => {
-  submitStatus.value = 'idle';
-  
+  submitStatus.value = "idle";
+
   if (!validateForm()) {
     return;
   }
@@ -224,23 +292,25 @@ const handleSubmit = () => {
 
   // Simulate form submission with mailto fallback
   setTimeout(() => {
-    const mailtoLink = `mailto:your.email@example.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(
+    const mailtoLink = `mailto:sgurram1107@gmail.com?subject=${encodeURIComponent(
+      formData.subject
+    )}&body=${encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
     )}`;
-    
+
     window.location.href = mailtoLink;
-    
+
     // Reset form
-    Object.keys(formData).forEach(key => {
-      formData[key as keyof ContactFormData] = '';
+    Object.keys(formData).forEach((key) => {
+      formData[key as keyof ContactFormData] = "";
     });
-    
-    submitStatus.value = 'success';
+
+    submitStatus.value = "success";
     isSubmitting.value = false;
 
     // Clear success message after 5 seconds
     setTimeout(() => {
-      submitStatus.value = 'idle';
+      submitStatus.value = "idle";
     }, 5000);
   }, 500);
 };

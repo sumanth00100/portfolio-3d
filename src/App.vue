@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { ref } from "vue";
 
 const mobileMenuOpen = ref(false);
 
@@ -20,9 +20,9 @@ const closeMobileMenu = () => {
           <router-link to="/" class="logo" @click="closeMobileMenu">
             <span class="logo-text">Portfolio</span>
           </router-link>
-          
-          <button 
-            class="mobile-menu-toggle" 
+
+          <button
+            class="mobile-menu-toggle"
             @click="toggleMobileMenu"
             :aria-expanded="mobileMenuOpen"
             aria-label="Toggle mobile menu"
@@ -32,9 +32,15 @@ const closeMobileMenu = () => {
 
           <div class="nav-links" :class="{ active: mobileMenuOpen }">
             <router-link to="/" @click="closeMobileMenu">Home</router-link>
-            <router-link to="/about" @click="closeMobileMenu">About</router-link>
-            <router-link to="/projects" @click="closeMobileMenu">Projects</router-link>
-            <router-link to="/contact" @click="closeMobileMenu">Contact</router-link>
+            <router-link to="/about" @click="closeMobileMenu"
+              >About</router-link
+            >
+            <router-link to="/projects" @click="closeMobileMenu"
+              >Projects</router-link
+            >
+            <router-link to="/contact" @click="closeMobileMenu"
+              >Contact</router-link
+            >
           </div>
         </div>
       </nav>
@@ -119,7 +125,7 @@ const closeMobileMenu = () => {
 
 .hamburger::before,
 .hamburger::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 28px;
   height: 2px;
@@ -165,7 +171,7 @@ const closeMobileMenu = () => {
 }
 
 .nav-links a::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -4px;
   left: 0;

@@ -1,31 +1,36 @@
-import type { TimelineItem } from '../types';
+import type { TimelineItem } from "../types";
 
 export const timeline: TimelineItem[] = [
   {
-    year: '2022 - Present',
-    title: 'Software Engineer',
-    company: 'CrossCountry Mortgage',
-    description: 'Frontend-focused engineer building mortgage and internal business portals. Built Vue 3 + TypeScript features for loan/audit/pricing workflows, integrated UI with multiple backend services, and debugged production issues end-to-end coordinating with QA/product/API teams.',
-    type: 'work',
+    year: "Jan 2024 – Present",
+    title: "Software Engineer",
+    company: "CrossCountry Mortgage, LLC., Charlotte, NC",
+    description:
+      "Architected full-stack Vue, React, and TypeScript applications with .NET Core APIs serving 6,000+ loan officers. Built Storybook component libraries, integrated FreddieMac AI OCR reducing verification time by 70%, and automated E2E testing with Playwright achieving 70% workflow coverage.",
+    type: "work",
   },
   {
-    year: '2023',
-    title: 'E2E Automation Excellence',
-    description: 'Improved UI test coverage and assisted QA automation using TypeScript + Playwright. Implemented stable locators, reusable helpers, and reduced flaky tests.',
-    type: 'achievement',
+    year: "2023",
+    title: "MS in Computer Science",
+    company: "University of North Carolina at Charlotte",
+    description:
+      "Graduated with 3.9 GPA. Coursework: Data Structures, Computer Networks, Cloud Computing.",
+    type: "education",
   },
   {
-    year: '2021',
-    title: 'Full Stack Developer',
-    company: 'Previous Company',
-    description: 'Developed full-stack applications using React, Vue, and Node.js. Worked on API integration, database design, and deployment automation.',
-    type: 'work',
+    year: "Oct 2020 – Dec 2021",
+    title: "Associate Software Engineer",
+    company: "Infor Pvt Ltd., Hyderabad, India",
+    description:
+      "Developed full-stack React, Java, Spring Boot applications supporting 60,000+ FSM users. Built mobile widgets and REST/SOAP APIs for financial modules, and integrated FSM data via 50,000+ monthly BOD/XML transactions, reducing data-sync errors by 40%.",
+    type: "work",
   },
   {
-    year: '2020',
-    title: 'Bachelor of Technology',
-    company: 'University',
-    description: 'Graduated with a degree in Computer Science. Specialized in web development, algorithms, and software engineering.',
-    type: 'education',
+    year: "May 2019 – July 2020",
+    title: "Front-End Engineer",
+    company: "Ridhan Technologies, Hyderabad, India",
+    description:
+      "Developed healthcare delivery platform features using Angular, JavaScript, and HTML, contributing to 40% increase in user engagement. Led UI/UX improvements achieving 95% client satisfaction rating.",
+    type: "work",
   },
 ];

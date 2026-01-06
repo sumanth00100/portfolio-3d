@@ -11,7 +11,7 @@ export interface Project {
 
 export interface Skill {
   name: string;
-  category: 'frontend' | 'backend' | 'tools' | 'other';
+  category: "frontend" | "backend" | "tools" | "other";
   level: number; // 1-5
 }
 
@@ -20,7 +20,7 @@ export interface TimelineItem {
   title: string;
   company?: string;
   description: string;
-  type: 'education' | 'work' | 'achievement';
+  type: "education" | "work" | "achievement";
 }
 
 export interface ContactFormData {

@@ -6,7 +6,7 @@ A modern, interactive portfolio website showcasing my work as a Frontend-Focused
 
 **Sumanth Reddy**  
 Frontend-Focused Full-Stack Software Engineer  
-*Vue/React engineer focused on performance, UX, and reliable integrations*
+_Vue/React engineer focused on performance, UX, and reliable integrations_
 
 Frontend-focused engineer at CrossCountry Mortgage building mortgage and internal business portals. Strong in Vue 3 + TypeScript, reusable component design, and integrating APIs/microservices. Experienced in debugging production issues, collaborating with QA/API teams, and improving test automation.
 
@@ -55,16 +55,17 @@ npm run preview
 You can switch between the two 3D hero animations:
 
 **CodeToUIHero** (Current - Code-to-UI transformation):
+
 ```vue
-// In src/views/Home.vue
-import CodeToUIHero from '../components/CodeToUIHero.vue';
+// In src/views/Home.vue import CodeToUIHero from
+'../components/CodeToUIHero.vue';
 <CodeToUIHero />
 ```
 
 **ThreeHero** (Orb with particles):
+
 ```vue
-// In src/views/Home.vue
-import ThreeHero from '../components/ThreeHero.vue';
+// In src/views/Home.vue import ThreeHero from '../components/ThreeHero.vue';
 <ThreeHero />
 ```
 
@@ -79,6 +80,7 @@ import ThreeHero from '../components/ThreeHero.vue';
 ### Add Your Own Projects
 
 Edit `src/data/projects.ts` and add your personal/side projects with:
+
 - Project title, description
 - Technologies used (tags)
 - GitHub repo link

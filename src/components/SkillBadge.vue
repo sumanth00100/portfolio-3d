@@ -1,10 +1,13 @@
 <template>
   <div class="skill-badge">
     <div class="skill-name">{{ skill.name }}</div>
-    <div class="skill-level" :aria-label="`Skill level: ${skill.level} out of 5`">
-      <div 
-        v-for="i in 5" 
-        :key="i" 
+    <div
+      class="skill-level"
+      :aria-label="`Skill level: ${skill.level} out of 5`"
+    >
+      <div
+        v-for="i in 5"
+        :key="i"
         class="skill-dot"
         :class="{ active: i <= skill.level }"
       ></div>
@@ -13,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-import type { Skill } from '../types';
+import type { Skill } from "../types";
 
 defineProps<{
   skill: Skill;

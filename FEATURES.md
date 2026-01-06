@@ -5,21 +5,25 @@
 Your portfolio now includes **TWO** amazing hero animations:
 
 ### 1. CodeToUIHero ⭐ (Currently Active)
+
 **Perfect for: Frontend Developers**
 
 **Animation Flow:**
+
 ```
 Floating Code → Assembling → Wireframe → Real UI
    (0-2s)         (2-5s)       (5-6.5s)    (6.5s+)
 ```
 
 **What it shows:**
+
 - ✨ 40 floating code symbols (`<`, `>`, `{`, `}`, etc.)
 - 🔄 Symbols assemble into organized grid
 - 📐 Wireframe UI structure emerges
 - 💎 Beautiful glassmorphic window fades in
 
 **Why it's great:**
+
 - Tells your story as a frontend developer
 - Shows transformation from code to UI
 - Unique and memorable
@@ -28,15 +32,18 @@ Floating Code → Assembling → Wireframe → Real UI
 ---
 
 ### 2. ThreeHero (Alternative)
+
 **Perfect for: Creative/Artistic developers**
 
 **Features:**
+
 - 🌌 Animated 3D orb with flat shading
 - ✨ 1500 particle system
 - 🖱️ Parallax mouse movement
 - 🎨 Dynamic lighting effects
 
 **Why it's great:**
+
 - Abstract and artistic
 - Smooth animations
 - Interactive (responds to mouse)
@@ -47,19 +54,23 @@ Floating Code → Assembling → Wireframe → Real UI
 ## 🎯 Complete Portfolio Features
 
 ### Pages
+
 1. **Home** (`/`)
+
    - 3D hero animation
    - Skills showcase (by category)
    - Featured projects grid
    - Call-to-action buttons
 
 2. **Projects** (`/projects`)
+
    - Filterable project cards
    - Tag-based filtering
    - Hover effects with image zoom
    - GitHub & live demo links
 
 3. **About** (`/about`)
+
    - Professional timeline
    - Work experience & education
    - Resume download button
@@ -72,6 +83,7 @@ Floating Code → Assembling → Wireframe → Real UI
    - Mailto fallback
 
 ### Design Features
+
 - 🌙 Modern dark theme
 - 🎨 Vue green accent (#42b883)
 - 📱 Fully responsive (mobile-first)
@@ -79,6 +91,7 @@ Floating Code → Assembling → Wireframe → Real UI
 - 🔍 Glass morphism effects
 
 ### Technical Features
+
 - ⚡ Built with Vue 3 + TypeScript + Vite
 - 🎮 Three.js for 3D graphics
 - 🚀 Performance optimized
@@ -91,17 +104,17 @@ Floating Code → Assembling → Wireframe → Real UI
 ## 🔄 How to Switch Hero Animations
 
 ### Use CodeToUIHero (Current):
+
 ```vue
-// src/views/Home.vue
-import CodeToUIHero from '../components/CodeToUIHero.vue';
+// src/views/Home.vue import CodeToUIHero from '../components/CodeToUIHero.vue';
 
 <CodeToUIHero />
 ```
 
 ### Use ThreeHero:
+
 ```vue
-// src/views/Home.vue
-import ThreeHero from '../components/ThreeHero.vue';
+// src/views/Home.vue import ThreeHero from '../components/ThreeHero.vue';
 
 <ThreeHero />
 ```
@@ -110,13 +123,13 @@ import ThreeHero from '../components/ThreeHero.vue';
 
 ## 📊 Performance Stats
 
-| Metric | Value |
-|--------|-------|
-| Initial Load | ~200ms |
-| FPS | 60fps (stable) |
-| Memory Usage | ~50MB |
-| Lighthouse Score | 95+ |
-| Bundle Size | ~150KB (gzipped) |
+| Metric           | Value            |
+| ---------------- | ---------------- |
+| Initial Load     | ~200ms           |
+| FPS              | 60fps (stable)   |
+| Memory Usage     | ~50MB            |
+| Lighthouse Score | 95+              |
+| Bundle Size      | ~150KB (gzipped) |
 
 ---
 
@@ -134,6 +147,7 @@ import ThreeHero from '../components/ThreeHero.vue';
 ## 🎨 Customization Quick Guide
 
 ### Update Personal Info
+
 1. **Home**: Edit `src/views/Home.vue` (name, title)
 2. **Projects**: Edit `src/data/projects.ts`
 3. **Skills**: Edit `src/data/skills.ts`
@@ -141,15 +155,17 @@ import ThreeHero from '../components/ThreeHero.vue';
 5. **Contact**: Edit `src/views/Contact.vue`
 
 ### Change Colors
+
 ```css
 /* src/style.css */
 :root {
-  --primary-color: #42b883;  /* Change this */
+  --primary-color: #42b883; /* Change this */
   --secondary-color: #35a372; /* And this */
 }
 ```
 
 ### Add Resume
+
 Replace `public/resume.pdf` with your actual resume
 
 ---
@@ -167,6 +183,7 @@ npm run preview
 ```
 
 Deploy to:
+
 - ✅ Vercel
 - ✅ Netlify
 - ✅ GitHub Pages

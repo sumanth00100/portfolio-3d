@@ -1,17 +1,20 @@
 # Code-to-UI Hero Animation
 
 ## Overview
+
 A storytelling 3D animation that represents the journey of frontend development - from code to beautiful user interfaces.
 
 ## Animation Sequence (7 seconds total)
 
 ### Phase 1: Floating Code (0-2s)
+
 - 40 floating code symbols (`<`, `>`, `{`, `}`, etc.)
 - Symbols drift randomly in 3D space
 - Gentle rotation and movement
 - Represents the raw materials of coding
 
 ### Phase 2: Assembly (2-5s)
+
 - Code symbols begin moving toward target positions
 - Smooth easing animation (ease-in-out cubic)
 - Symbols form a grid pattern
@@ -19,6 +22,7 @@ A storytelling 3D animation that represents the journey of frontend development 
 - Represents code being structured and organized
 
 ### Phase 3: Wireframe UI (5-6.5s)
+
 - Wireframe window emerges from assembled symbols
 - Browser window outline with:
   - Window controls (3 dots)
@@ -29,6 +33,7 @@ A storytelling 3D animation that represents the journey of frontend development 
 - Represents the wireframe/design phase
 
 ### Phase 4: Real UI (6.5s+)
+
 - Beautiful glassmorphic UI fades in
 - Smooth gradient backgrounds
 - Animated content lines sliding in
@@ -37,18 +42,21 @@ A storytelling 3D animation that represents the journey of frontend development 
 ## Technical Features
 
 ### Performance Optimizations
+
 - Device pixel ratio capped at 2
 - Rendering paused when tab is hidden
 - Proper Three.js resource cleanup
 - Reduced particle count on mobile (20 vs 40)
 
 ### Accessibility
+
 - Reduced motion support (skips to final state)
 - ARIA labels for screen readers
 - Semantic HTML structure
 - No motion sickness triggers
 
 ### Responsive Design
+
 - Adapts to mobile screens
 - Smaller wireframe window on mobile
 - Touch-friendly interface
@@ -65,6 +73,7 @@ A storytelling 3D animation that represents the journey of frontend development 
 ## Customization Options
 
 ### Adjust Animation Timing
+
 ```typescript
 // In CodeToUIHero.vue, around line 95-110
 setTimeout(() => {
@@ -77,6 +86,7 @@ setTimeout(() => {
 ```
 
 ### Change Code Symbols
+
 ```typescript
 // In CodeToUIHero.vue, around line 29
 const codeChars = [
@@ -86,6 +96,7 @@ const codeChars = [
 ```
 
 ### Modify Colors
+
 ```css
 /* In CodeToUIHero.vue <style> section */
 /* Primary color: #42b883 (Vue green) */
@@ -93,6 +104,7 @@ const codeChars = [
 ```
 
 ### Particle Count
+
 ```typescript
 // In createCodeSymbols(), around line 115
 const symbolCount = prefersReducedMotion ? 20 : 40;
@@ -101,24 +113,30 @@ const symbolCount = prefersReducedMotion ? 20 : 40;
 ```
 
 ## Browser Compatibility
+
 - Chrome 90+ ✅
 - Firefox 88+ ✅
 - Safari 14+ ✅
 - Edge 90+ ✅
 
 ## Performance Metrics
+
 - Initial load: ~200ms
 - FPS: 60fps (consistent)
 - Memory usage: ~50MB
 - CPU usage: Low (<10% on modern hardware)
 
 ## Alternatives
+
 If you prefer a different animation style, you can switch to:
+
 - **ThreeHero**: Animated orb with particles (more abstract/artistic)
 - Custom animation: Use the structure as a template
 
 ## Credits
+
 Built with:
+
 - Three.js for 3D rendering
 - Vue 3 for reactive framework
 - TypeScript for type safety

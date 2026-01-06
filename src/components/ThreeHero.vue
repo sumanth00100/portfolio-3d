@@ -1,6 +1,6 @@
 <template>
-  <div 
-    ref="containerRef" 
+  <div
+    ref="containerRef"
     class="three-hero"
     role="img"
     aria-label="Interactive 3D background with animated sphere and particles"
@@ -10,8 +10,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from 'vue';
-import * as THREE from 'three';
+import { ref, onMounted, onUnmounted } from "vue";
+import * as THREE from "three";
 
 const containerRef = ref<HTMLDivElement | null>(null);
 const canvasRef = ref<HTMLCanvasElement | null>(null);
@@ -27,7 +27,9 @@ let mouseY = 0;
 let isVisible = true;
 
 // Check for reduced motion preference
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prefersReducedMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
 
 const init = () => {
   if (!canvasRef.value || !containerRef.value) return;
@@ -50,12 +52,15 @@ const init = () => {
     canvas: canvasRef.value,
     antialias: true,
     alpha: true,
-    powerPreference: 'high-performance',
+    powerPreference: "high-performance",
   });
-  
+
   // Cap pixel ratio for performance
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.setSize(containerRef.value.clientWidth, containerRef.value.clientHeight);
+  renderer.setSize(
+    containerRef.value.clientWidth,
+    containerRef.value.clientHeight
+  );
   renderer.setClearColor(0x0a0a0a, 1);
 
   // Create orb (sphere)
@@ -79,7 +84,10 @@ const init = () => {
     positions[i] = (Math.random() - 0.5) * 50;
   }
 
-  particlesGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+  particlesGeometry.setAttribute(
+    "position",
+    new THREE.BufferAttribute(positions, 3)
+  );
 
   const particlesMaterial = new THREE.PointsMaterial({
     color: 0x42b883,
@@ -104,15 +112,15 @@ const init = () => {
   scene.add(pointLight2);
 
   // Handle window resize
-  window.addEventListener('resize', onWindowResize);
-  
+  window.addEventListener("resize", onWindowResize);
+
   // Handle mouse movement for parallax
   if (!prefersReducedMotion) {
-    window.addEventListener('mousemove', onMouseMove);
+    window.addEventListener("mousemove", onMouseMove);
   }
 
   // Handle visibility change to pause rendering when hidden
-  document.addEventListener('visibilitychange', onVisibilityChange);
+  document.addEventListener("visibilitychange", onVisibilityChange);
 
   // Start animation
   animate();
@@ -120,10 +128,14 @@ const init = () => {
 
 const onWindowResize = () => {
   if (!containerRef.value) return;
-  
-  camera.aspect = containerRef.value.clientWidth / containerRef.value.clientHeight;
+
+  camera.aspect =
+    containerRef.value.clientWidth / containerRef.value.clientHeight;
   camera.updateProjectionMatrix();
-  renderer.setSize(containerRef.value.clientWidth, containerRef.value.clientHeight);
+  renderer.setSize(
+    containerRef.value.clientWidth,
+    containerRef.value.clientHeight
+  );
 };
 
 const onMouseMove = (event: MouseEvent) => {
@@ -145,11 +157,11 @@ const animate = () => {
   if (!prefersReducedMotion) {
     orb.rotation.x += 0.001;
     orb.rotation.y += 0.002;
-    
+
     // Parallax effect
     orb.position.x += (mouseX * 2 - orb.position.x) * 0.02;
     orb.position.y += (mouseY * 2 - orb.position.y) * 0.02;
-    
+
     // Rotate particles
     particles.rotation.y += 0.0005;
     particles.rotation.x += 0.0002;
@@ -164,9 +176,9 @@ const cleanup = () => {
     cancelAnimationFrame(animationFrameId);
   }
 
-  window.removeEventListener('resize', onWindowResize);
-  window.removeEventListener('mousemove', onMouseMove);
-  document.removeEventListener('visibilitychange', onVisibilityChange);
+  window.removeEventListener("resize", onWindowResize);
+  window.removeEventListener("mousemove", onMouseMove);
+  document.removeEventListener("visibilitychange", onVisibilityChange);
 
   // Dispose of Three.js resources
   if (scene) {
